@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/setup.ps1
+!/requirements.txt
+!/scripts/
+!/scripts/*.py
+!/references/
+!/references/*.md
+!/references/print-preview.png
+!/examples/
+!/examples/demo.json
+!/tests/
+!/tests/test_skill.py
+!/THIRD_PARTY.md

@@ -1,0 +1,5 @@
+{
+  "一、示例章节": {"role":"heading1","NameFarEast":"黑体","Size":18,"Bold":-1},
+  "1.1 二级标题": {"role":"heading2","Size":15,"KeepWithNext":-1},
+  "$objects": {"table1":{"repeat":true}}
+}
